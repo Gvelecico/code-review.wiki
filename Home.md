@@ -95,7 +95,7 @@ CSU01 – Inserir dinheiro
 | 1. O Cliente solicita devolução do saldorestante como troco.   | | 
 |    | 2. O Sistema verifica o saldo e devolve aquantidade do saldo em notas de papelmoeda| 
 |    | 3. O Sistema zera o valor do saldo.| 
-|    | 3. O sistema informa o saldo atual. Casode Uso é encerrado.| 
+|    | 4. O sistema informa o saldo atual. Casode Uso é encerrado.| 
 
 
 # 1.4  Protótipos
