@@ -72,7 +72,7 @@ CSU01 – Inserir dinheiro
 | Fluxo de Exceção 1: 2a. O saldo é insuficiente para emissão do bilhete.  | | 
 |------------|-------|
 | Ações do Ator      | Ações do Sistema| 
-| |1. O Sistema informa que o saldo éinsuficiente. | 
+| 1. O Cliente solicita impressão do bilhete de transporte. |1. O Sistema informa que o saldo é insuficiente. | 
 |    | 2. Volta ao passo 3 do Fluxo Principal.| 
 
 
