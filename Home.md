@@ -82,7 +82,7 @@ CSU01 – Inserir dinheiro
 |------------|-------|
 | Nome     | Solicitar troco| 
 | Sumário    | O troco é devolvido. Vale ressaltar que o troco também é emnota de papel-moeda.| 
-| Complexidade     | Fácoç| 
+| Complexidade     | Fácil| 
 | Regras de Negócio     | N/D| 
 | Pré-condições     | Controle| 
 | Pós-condição     | O valor inserido é adicionado ao saldo total disponível.| 
