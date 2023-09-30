@@ -13,7 +13,8 @@ sua operação.
 | Cliente      | Usuário da máquina de vender bilhetes.| 
 
 # 1.2 Diagrama dos Casos de Uso
-![Captura de tela 2023-09-29 040443](https://github.com/Gvelecico/code-review/assets/101369072/4a29dd64-31b7-4a7f-8db7-00c4ee6e7c94)
+![1](https://github.com/Gvelecico/code-review/assets/101369072/8e705edb-6c8e-434f-88a4-740122958899)
+
 
 # 1.3  Especificação dos Casos de Uso 
 CSU01 – Inserir dinheiro 
@@ -102,30 +103,35 @@ CSU01 – Inserir dinheiro
 
 1.4.1 Tela principal
 
+![2](https://github.com/Gvelecico/code-review/assets/101369072/77d27d3a-ff95-49f2-ad76-c31eeb4184b0)
 
-![Captura de tela 2023-09-29 150350](https://github.com/Gvelecico/code-review/assets/101369072/d3551f67-1e23-4e9a-b99c-db66d00e245e)
+
 
 # 2  Projeto Orientado a Objetos
 
 2.1 Diagrama de Classes Principal
 
+![3](https://github.com/Gvelecico/code-review/assets/101369072/be5d253a-5a92-4249-918f-9bef5cecf6aa)
 
-![Captura de tela 2023-09-29 150507](https://github.com/Gvelecico/code-review/assets/101369072/68c5cc5c-0497-4d7f-a29e-14051ccc7c54)
+
 
 2.2 Diagrama de Classes de interação
 
-![Captura de tela 2023-09-29 150546](https://github.com/Gvelecico/code-review/assets/101369072/79e6d0fd-b58f-4af2-981d-8d31f0485a14)
+![4](https://github.com/Gvelecico/code-review/assets/101369072/ca2d6655-060f-4b0b-88f6-60e419718694)
+
 
 2.3 Diagrama de Seqüência – Inserir dinheiro
 
-![Captura de tela 2023-09-29 150712](https://github.com/Gvelecico/code-review/assets/101369072/149b1b9e-4e7f-4867-a429-654ebff3147d)
+![5](https://github.com/Gvelecico/code-review/assets/101369072/bc24d4f8-b137-4f6c-906a-c64b4f2bdf12)
 
 2.4 Diagrama de Seqüência – Solicitar bilhete
 
-![Captura de tela 2023-09-29 150905](https://github.com/Gvelecico/code-review/assets/101369072/fbc7b205-8042-4ddf-aaec-b26a49440c72)
+![6](https://github.com/Gvelecico/code-review/assets/101369072/f85a27e6-8d5f-4c2b-8bf0-c9cef3188a7e)
+
 
 2.5 Diagrama de Seqüência – Solicitar troco
 
-![Captura de tela 2023-09-29 150941](https://github.com/Gvelecico/code-review/assets/101369072/ecf8d601-56d4-42e8-9ae8-5957825473ba)
+
+![7](https://github.com/Gvelecico/code-review/assets/101369072/ced7564a-6b00-4a93-b179-700e7d2765bd)
 
 
